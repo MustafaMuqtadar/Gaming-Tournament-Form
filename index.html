@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Gaming Tech | RDR2 Tournament</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="https://press.asus.com/assets/w_743,h_640/4a83deef-f73a-44e9-a9d6-1ae062de6fb9/ROG%20logo_red.png"
+                alt="ROG Logo">
+            <h2>Syed Gaming Tech</h2>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#tournament">Tournament</a></li>
+            <li><a href="#register">Register</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>Red Dead Redemption 2</h1>
+
+            <h2>Ultimate Gaming Tournament 2026</h2>
+
+            <p>
+                Compete against the best players, prove your skills,
+                and win exciting prizes in the biggest RDR2 tournament.
+            </p>
+
+            <a href="#register" class="btn">Join Tournament</a>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about" class="about">
+
+        <h2>About Syed Gaming Tech</h2>
+
+        <p>
+            Syed Gaming Tech is a professional gaming community
+            dedicated to organizing competitive tournaments,
+            gaming events, and esports activities.
+        </p>
+
+    </section>
+
+    <!-- TOURNAMENT DETAILS -->
+
+    <section id="tournament" class="tournament">
+
+        <h2>Tournament Details</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Prize Pool</h3>
+                <p>$5,000</p>
+            </div>
+
+            <div class="card">
+                <h3>Date</h3>
+                <p>25 July 2026</p>
+            </div>
+
+            <div class="card">
+                <h3>Platform</h3>
+                <p>PC / PlayStation / Xbox</p>
+            </div>
+
+            <div class="card">
+                <h3>Mode</h3>
+                <p>Battle Royale</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- REGISTRATION FORM -->
+
+    <section id="register" class="register">
+
+        <h2>Tournament Registration</h2>
+
+        <form action="thankyou.html">
+
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" required placeholder="Enter Full Name">
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" required placeholder="Enter Email">
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" required placeholder="Create Password">
+            </div>
+
+            <div class="form-group">
+                <label>Date of Birth</label>
+                <input type="date" required>
+            </div>
+
+            <div class="form-group">
+                <label>Preferred Gaming Time</label>
+                <input type="time" required>
+            </div>
+
+            <!-- RADIO -->
+
+            <div class="form-group">
+                <label>Gaming Platform</label>
+
+                <div class="radio-group">
+                    <label><input type="radio" name="platform" required> PC</label>
+
+                    <label><input type="radio" name="platform"> PlayStation</label>
+
+                    <label><input type="radio" name="platform"> Xbox</label>
+                </div>
+
+            </div>
+
+            <!-- CHECKBOX -->
+
+            <div class="form-group">
+                <label>Game Modes</label>
+
+                <div class="checkbox-group">
+
+                    <label>
+                        <input type="checkbox"> Solo
+                    </label>
+
+                    <label>
+                        <input type="checkbox"> Duo
+                    </label>
+
+                    <label>
+                        <input type="checkbox"> Squad
+                    </label>
+
+                </div>
+
+            </div>
+
+            <!-- SELECT -->
+
+            <div class="form-group">
+                <label>Select Region</label>
+
+                <select required>
+
+                    <option value="">Choose Region</option>
+
+                    <option>Asia</option>
+
+                    <option>Europe</option>
+
+                    <option>North America</option>
+
+                    <option>South America</option>
+
+                </select>
+
+            </div>
+
+            <!-- FILE -->
+
+            <div class="form-group">
+                <label>Upload Profile Image</label>
+
+                <input type="file" accept=".png,.jpg,.jpeg,image/png,image/jpeg" required>
+
+            </div>
+
+            <button class="submit-btn">
+                Register Now
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer>
+
+        <h3>Syed Gaming Tech</h3>
+
+        <p>© 2026 All Rights Reserved</p>
+
+    </footer>
+
+</body>
+
+</html>
